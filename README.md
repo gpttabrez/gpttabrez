@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi there 👋 I'm Tabu (gpttabrez)
 
-<!--
-**gpttabrez/gpttabrez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android Developer | Python | Web Development | Open Source Contributor
 
-Here are some ideas to get you started:
+### ✅ Recent Open Source Contribution
+- ✅ Completed **OpenChatStudio Issue #2600** (Alpine.js refactor)
+- ✅ PR: **#2742** merged/approved
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Skills
+- Android (Java, Kotlin)
+- Python (APIs, automation)
+- JavaScript + Web
+
+### 📌 Currently focused on
+- Building real projects and earning through open-source + bounties
