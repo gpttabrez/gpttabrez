@@ -1,15 +1,16 @@
-## Hi there 👋 I'm Tabu (gpttabrez)
+Hi 👋 I'm Tabu (gpttabrez)
 
-Android Developer | Python | Web Development | Open Source Contributor
+I build real-world developer tools — Android apps, Discord bots, automation systems, and web analyzers.
 
-### ✅ Recent Open Source Contribution
-- ✅ Completed **OpenChatStudio Issue #2600** (Alpine.js refactor)
-- ✅ PR: **#2742** merged/approved
+🔧 Focus Areas
+• Android (Java/Kotlin + Firebase)
+• Python automation & bot systems
+• Discord community tools
+• Web tools & analyzers
 
-### 🔧 Skills
-- Android (Java, Kotlin)
-- Python (APIs, automation)
-- JavaScript + Web
+🏆 Open Source
+• Fixed OpenChatStudio issue #2600
+• PR #2742 merged (Alpine.js refactor)
 
-### 📌 Currently focused on
-- Building real projects and earning through open-source + bounties
+🎯 Goal
+Building production-grade tools and earning through open-source collaboration.
